@@ -1,0 +1,13 @@
+; MetaTrader 5 Optimization & Prop-Firm Baseline Preset
+; Strategy: CryonX EA MT5 v1.3 (MT5)
+; Target Symbol: XAUUSD | Timeframe: M15
+; Documentation & Source Reference: https://unex45.com/en/mql5/184-cryonx-ea-mt5-source-code/
+InpMagicNumber=450184||450184||1||450184||N
+InpRiskPercentPerTrade=0.50||0.25||0.25||1.50||Y
+InpMaxSpreadPoints=22||15||5||35||Y
+InpMaxDailyDrawdownPct=3.20||2.00||0.50||4.50||N
+InpUseNewsFilter=true||false||0||true||N
+InpUseVolatilityFilter=true||false||0||true||N
+InpSessionStartServerHour=2||0||1||8||N
+InpSessionEndServerHour=22||18||1||23||N
+InpTrailingStopATRMult=1.80||1.20||0.20||3.00||Y

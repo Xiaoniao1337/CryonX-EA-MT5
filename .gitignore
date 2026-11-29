@@ -1,0 +1,8 @@
+# MetaTrader 4 / 5 compiled binaries & logs
+*.ex4
+*.ex5
+*.log
+*.hst
+*.tkc
+*.hcc
+tester/cache/
